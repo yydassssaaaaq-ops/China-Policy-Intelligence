@@ -10,6 +10,7 @@
 
 | 想核查的判断 | 从这里进入 |
 |---|---|
+| 1 月的补贴申请对应哪一年的车 | [北京、泰安、哈尔滨三地对照](docs/auto-2026-12.md) · [跨年结论](https://yydassssaaaaq-ops.github.io/China-Policy-Intelligence/#con-auto-cutoff) |
 | 2019 年方案、2026 年公告与收入归属 | [主结论的证据链](https://yydassssaaaaq-ops.github.io/China-Policy-Intelligence/#con-retail) |
 | 土地收入、地方债、AI 与基础设施支出 | [两本预算的对照与复算](docs/fiscal.md) |
 | 对珠宝、新车、地板与三家上市公司的影响 | [政策传导图](https://yydassssaaaaq-ops.github.io/China-Policy-Intelligence/#pol-tax31) · [财报、行情与反例](docs/industries.md) |

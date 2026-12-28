@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-15",
+  "grade": null,
+  "id": "src-retail-2611",
+  "locator": "基本情况表，限额以上单位商品零售额中汽车类行及表注",
+  "origin": "nbs-retail-202611",
+  "publisher": "国家统计局",
+  "recorded": "2026-12-28T21:07:37+08:00",
+  "regions": [
+    "全国"
+  ],
+  "released_at": "2026-12-15T10:00:00+08:00",
+  "sources": [],
+  "strength": "公开统计",
+  "summary": "汽车类零售额11月同比下降20.5%，前11个月下降16.0%，均为名义变动。",
+  "tags": [
+    "汽车",
+    "零售"
+  ],
+  "title": "11月社会消费品零售及汽车类",
+  "type": "证据",
+  "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html"
+}

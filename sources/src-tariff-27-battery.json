@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-28",
+  "grade": null,
+  "id": "src-tariff-27-battery",
+  "locator": "附4第6页第121、123行，调整前后及对应关系列",
+  "origin": "tariff-2026-7",
+  "publisher": "国务院关税税则委员会",
+  "recorded": "2026-12-28T21:07:37+08:00",
+  "regions": [
+    "全国"
+  ],
+  "sources": [],
+  "strength": "官方原文",
+  "summary": "原8507.8090中的一部分单列8507.8010。所列最惠国和普通税率与原其他项分别同为10%和40%。",
+  "tags": [
+    "贸易",
+    "关税",
+    "电池"
+  ],
+  "title": "钠离子蓄电池新旧税号对应",
+  "type": "证据",
+  "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/P020261228401057836261.pdf"
+}

@@ -1,0 +1,15 @@
+{
+  "basis": "2026年度汽车细则先于次年方向表述，不推定2027年延续同一补贴标准。",
+  "created": "2026-12-28T21:10:04+08:00",
+  "from": "pol-auto-renew",
+  "id": "edge-pol-auto-renew-sig-renew-27",
+  "kind": "事实",
+  "relation": "时间先后",
+  "sources": [
+    "src-auto-renew",
+    "src-renew-brief-27"
+  ],
+  "strength": "官方原文",
+  "to": "sig-renew-27",
+  "type": "关系"
+}

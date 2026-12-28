@@ -1,0 +1,16 @@
+{
+  "basis": "按发票、首次登记和制造批次拆分后，才可把渠道结算同补贴进度对照。",
+  "created": "2026-12-28T21:07:37+08:00",
+  "from": "con-auto-cutoff",
+  "id": "edge-con-auto-cutoff-ind-auto",
+  "kind": "推论",
+  "relation": "关联",
+  "sources": [
+    "src-tax31",
+    "src-auto-renew",
+    "src-renew-ta-dec"
+  ],
+  "strength": "间接证据",
+  "to": "ind-auto",
+  "type": "关系"
+}

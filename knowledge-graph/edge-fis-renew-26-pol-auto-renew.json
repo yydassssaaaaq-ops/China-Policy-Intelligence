@@ -1,0 +1,16 @@
+{
+  "basis": "第十三、十四条给出汽车补贴资金渠道及清算流程，实际汽车份额待查。",
+  "created": "2026-12-28T21:07:37+08:00",
+  "from": "fis-renew-26",
+  "id": "edge-fis-renew-26-pol-auto-renew",
+  "kind": "事实",
+  "relation": "关联",
+  "sources": [
+    "src-auto-renew",
+    "src-renew-plan",
+    "src-renew-allot"
+  ],
+  "strength": "官方原文",
+  "to": "pol-auto-renew",
+  "type": "关系"
+}

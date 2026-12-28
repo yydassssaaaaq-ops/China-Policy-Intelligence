@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-21",
+  "grade": null,
+  "id": "src-npc-agenda-dec",
+  "locator": "新华社21日电第二段，国务院提请审议的议案",
+  "origin": "xinhua-npc-agenda-20261221",
+  "publisher": "最高人民法院网站转载新华社",
+  "recorded": "2026-12-28T21:10:04+08:00",
+  "regions": [
+    "全国"
+  ],
+  "released_at": "2026-12-21T18:18:44+08:00",
+  "sources": [],
+  "strength": "可靠媒体",
+  "summary": "建议议程涉及人工智能法草案等。早于本轮七日窗口，作为初审对照。",
+  "tags": [
+    "人工智能",
+    "立法"
+  ],
+  "title": "委员长会议建议审议人工智能法草案议案",
+  "type": "证据",
+  "url": "https://www.court.gov.cn/zixun/xiangqing/520801.html"
+}

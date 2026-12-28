@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-28",
+  "grade": null,
+  "id": "src-gdp-25-final",
+  "locator": "公告正文与附件1 GDP行",
+  "origin": "nbs-gdp-2025-final",
+  "publisher": "国家统计局",
+  "recorded": "2026-12-28T21:07:37+08:00",
+  "regions": [
+    "全国"
+  ],
+  "released_at": "2026-12-28T09:30:00+08:00",
+  "sources": [],
+  "strength": "公开统计",
+  "summary": "现价总量下修1306亿元，不变价增速维持5.0%。",
+  "tags": [
+    "GDP",
+    "核算"
+  ],
+  "title": "2025年GDP最终核实",
+  "type": "证据",
+  "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261228_1966164.html"
+}

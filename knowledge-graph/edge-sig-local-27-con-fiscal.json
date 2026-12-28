@@ -1,0 +1,15 @@
+{
+  "basis": "后续转移支付可能部分缓解地方压力，未建立与消费税或土地缺口逐项挂钩的安排。",
+  "created": "2026-12-28T21:07:37+08:00",
+  "from": "sig-local-27",
+  "id": "edge-sig-local-27-con-fiscal",
+  "kind": "推论",
+  "relation": "关联",
+  "sources": [
+    "src-fiscal-meeting-26",
+    "src-tax-qa"
+  ],
+  "strength": "间接证据",
+  "to": "con-fiscal",
+  "type": "关系"
+}

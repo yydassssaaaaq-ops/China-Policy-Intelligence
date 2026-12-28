@@ -1,0 +1,15 @@
+{
+  "basis": "前11个月出让收入减少提供观察基线。后续控量与优质地块溢价可能反向，不能反推既往降幅成因。",
+  "created": "2026-12-28T21:07:37+08:00",
+  "from": "fis-land",
+  "id": "edge-fis-land-sig-land-27",
+  "kind": "推论",
+  "relation": "关联",
+  "sources": [
+    "src-fis-2611",
+    "src-housing-meeting-26"
+  ],
+  "strength": "间接证据",
+  "to": "sig-land-27",
+  "type": "关系"
+}
