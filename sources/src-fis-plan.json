@@ -1,0 +1,23 @@
+{
+  "id": "src-fis-plan",
+  "type": "证据",
+  "title": "2026 年中央一般公共预算收入预算表",
+  "date": "2026-03-24",
+  "summary": "该表将上年执行数与当年预算并列，分析年初安排时使用当年预算列。",
+  "grade": null,
+  "strength": "官方原文",
+  "sources": [],
+  "tags": [
+    "消费税",
+    "预算",
+    "收入划分"
+  ],
+  "regions": [
+    "全国"
+  ],
+  "url": "https://yss.mof.gov.cn/2026zyczys/202603/t20260324_3986021.htm",
+  "publisher": "财政部预算司",
+  "origin": "mof-2026-budget",
+  "locator": "国内消费税行、中央一般公共预算收入行，取 2026 年预算列",
+  "recorded": "2026-12-28T18:45:57+08:00"
+}

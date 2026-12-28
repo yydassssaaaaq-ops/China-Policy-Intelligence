@@ -1,0 +1,14 @@
+{
+  "id": "edge-pol-tax31-sig-share",
+  "type": "关系",
+  "from": "pol-tax31",
+  "to": "sig-share",
+  "relation": "关联",
+  "kind": "事实",
+  "basis": "答问第三问把形成稳定的地区税源数据列为研究下划的前提。",
+  "sources": [
+    "src-tax-qa"
+  ],
+  "created": "2026-12-28T18:50:32+08:00",
+  "strength": "官方原文"
+}

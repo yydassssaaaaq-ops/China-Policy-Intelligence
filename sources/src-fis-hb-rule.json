@@ -1,0 +1,23 @@
+{
+  "id": "src-fis-hb-rule",
+  "type": "证据",
+  "title": "湖北省数据局答复算力券申领条件",
+  "date": "2026-11-13",
+  "summary": "支持范围包括智算、超算和基于算力的国产人工智能模型服务。公示后另有兑付环节。",
+  "grade": null,
+  "strength": "官方原文",
+  "sources": [],
+  "tags": [
+    "人工智能",
+    "算力",
+    "地方财力"
+  ],
+  "regions": [
+    "湖北省"
+  ],
+  "url": "https://sjj.hubei.gov.cn/hdjl/lxgs/202611/t20261113_6085005.shtml",
+  "publisher": "湖北省数据局",
+  "origin": "hb-compute-2026-rule",
+  "locator": "答复内容中服务范围、费用期间及公示兑付流程",
+  "recorded": "2026-12-28T18:45:57+08:00"
+}

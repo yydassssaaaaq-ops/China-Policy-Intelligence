@@ -1,0 +1,23 @@
+{
+  "id": "src-co-ctf-div",
+  "type": "证据",
+  "title": "周大福中期股息公告",
+  "date": "2026-11-24",
+  "summary": "01929 每股中期股息0.35港元，除净日为2026-12-16。若延长观察窗至该日，应调整除息影响。",
+  "grade": null,
+  "strength": "官方原文",
+  "sources": [],
+  "tags": [
+    "周大福",
+    "除息",
+    "市场行情"
+  ],
+  "regions": [
+    "香港"
+  ],
+  "recorded": "2026-12-28T18:46:52+08:00",
+  "publisher": "周大福珠宝集团有限公司",
+  "origin": "ctf-div-202609",
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400391_c.pdf",
+  "locator": "第1页，股息信息与香港持有人登记册相关信息"
+}

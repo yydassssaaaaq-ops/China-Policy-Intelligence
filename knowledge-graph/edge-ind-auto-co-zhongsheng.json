@@ -1,0 +1,15 @@
+{
+  "id": "edge-ind-auto-co-zhongsheng",
+  "type": "关系",
+  "from": "ind-auto",
+  "to": "co-zhongsheng",
+  "relation": "可能导致",
+  "kind": "因果假设",
+  "basis": "新车业务涉及零售重定价与结算时差，净效应看厂家让利和库存批次。",
+  "sources": [
+    "src-tax31",
+    "src-co-zhongsheng"
+  ],
+  "created": "2026-12-28T18:50:32+08:00",
+  "strength": "间接证据"
+}

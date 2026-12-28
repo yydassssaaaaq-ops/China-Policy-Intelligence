@@ -1,0 +1,23 @@
+{
+  "id": "src-fis-debt",
+  "type": "证据",
+  "title": "2026 年 10 月地方债发行与余额",
+  "date": "2026-11-27",
+  "summary": "区分地方债券的新增、再融资、还本付息和月末地方政府债务余额。",
+  "grade": null,
+  "strength": "公开统计",
+  "sources": [],
+  "tags": [
+    "地方财力",
+    "债务",
+    "再融资"
+  ],
+  "regions": [
+    "全国"
+  ],
+  "url": "https://zwgls.mof.gov.cn/tjsj/202611/t20261127_4005532.htm",
+  "publisher": "财政部债务管理司",
+  "origin": "mof-local-debt-202610",
+  "locator": "一（二）（三）和第二部分",
+  "recorded": "2026-12-28T18:45:57+08:00"
+}

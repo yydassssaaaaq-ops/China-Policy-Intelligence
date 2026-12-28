@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>研究图谱 · 中国政策情报</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="viewer.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="./index.html" aria-label="中国政策情报首页">
+      <svg width="35" height="35" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <path d="M18 3 32 11v14l-14 8-14-8V11Z" stroke="#6ee7d0" stroke-width="2"/>
+        <path d="m4 11 14 8 14-8M18 19v14M11 15v-5l7-4 7 4v6" stroke="#6ee7d0" stroke-width="2"/>
+        <g fill="#fff"><circle cx="18" cy="19" r="3.2"/><circle cx="4" cy="11" r="2.6"/><circle cx="32" cy="11" r="2.6"/><circle cx="18" cy="33" r="2.6"/></g>
+      </svg>
+      <span>中国政策情报<small>CHINA POLICY INTELLIGENCE</small></span>
+    </a>
+    <nav aria-label="研究导航">
+      <button aria-current="page" data-act="home" data-icon="graph">研究图谱</button>
+      <button data-act="conclusions" data-icon="layers">结论中心</button>
+      <button data-act="index" data-icon="archive">记录索引</button>
+    </nav>
+    <button class="search" data-act="index" data-icon="search" aria-label="搜索记录"><span>搜索事件、企业或结论</span><kbd>/</kbd></button>
+    <button class="icon-only" data-act="help" data-icon="help" aria-label="使用帮助" title="使用帮助"></button>
+  </header>
+  <section class="toolbar" aria-label="视图与筛选">
+    <div class="tabs modes" id="modes" aria-label="图谱范围">
+      <button data-mode="local" data-icon="focus">局部关联</button>
+      <button data-mode="up" data-icon="upstream">证据溯源</button>
+      <button data-mode="down" data-icon="downstream">影响传导</button>
+      <button data-mode="all" data-icon="globe">全局网络</button>
+    </div>
+    <div id="filters"></div>
+    <button data-act="reset" data-icon="reset" class="reset" title="恢复默认视图">重置</button>
+    <output id="count" aria-live="polite"></output>
+  </section>
+  <main>
+    <section class="workbench" aria-label="知识网络">
+      <div class="canvas">
+        <div class="context">
+          <button data-act="back" class="icon-only" data-icon="back" aria-label="返回上个中心" title="返回上个中心" disabled></button>
+          <span id="caption"></span>
+          <button data-act="sources" id="source-toggle" hidden></button>
+          <button data-act="details" id="open-details" data-icon="panel">详情</button>
+        </div>
+        <div id="viewport" tabindex="0" role="region" aria-label="图谱。拖动平移，滚轮缩放，方向键平移">
+          <div id="scene"></div>
+        </div>
+        <div class="foot">
+          <div id="legend" aria-label="突出关联">
+            <button class="yes" data-highlight="yes" title="突出支持、已验证"><i></i>支持</button>
+            <button class="no" data-highlight="no" title="突出限定、反驳、已证伪"><i></i>反驳与限定</button>
+            <button class="other" data-highlight="other" title="突出其他关联"><i></i>其他关联</button>
+            <span>虚线指推论或因果假设</span>
+          </div>
+          <div class="controls">
+            <button class="icon-only" data-act="minus" data-icon="minus" aria-label="缩小" title="缩小"></button>
+            <button data-act="one" id="scale" title="实际大小"></button>
+            <button class="icon-only" data-act="plus" data-icon="plus" aria-label="放大" title="放大"></button>
+            <button class="icon-only" data-act="fit" data-icon="fit" aria-label="适应画布" title="适应画布"></button>
+          </div>
+        </div>
+      </div>
+      <section class="timeline" aria-label="时间轴">
+        <div class="time-top">
+          <strong data-icon="time">时间轴</strong>
+          <span id="period"></span><span id="day-note">按记录日期排列 · 柱高为节点数</span>
+          <button data-act="dates">全部时间</button>
+        </div>
+        <div id="track">
+          <div id="bars"></div>
+          <div id="line"></div>
+          <div id="ticks"></div>
+          <input type="range" min="0" step="1" id="start" aria-label="起始记录日">
+          <input type="range" min="0" step="1" id="end" aria-label="结束记录日">
+        </div>
+      </section>
+    </section>
+    <aside id="detail" aria-label="记录详情"></aside>
+  </main>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <noscript>请开启 JavaScript，并确认本目录包含 data.js。</noscript>
+</body>
+</html>

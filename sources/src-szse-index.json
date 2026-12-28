@@ -1,0 +1,22 @@
+{
+  "id": "src-szse-index",
+  "type": "证据",
+  "title": "深交所日线 · 深证成指",
+  "date": "2026-12-15",
+  "summary": "2026-12-11、14、15收盘分别为10,684.36、10,748.88、10,771.87点。用作A股市场背景参照。",
+  "grade": null,
+  "strength": "公开统计",
+  "sources": [],
+  "tags": [
+    "市场行情",
+    "深证成指"
+  ],
+  "regions": [
+    "深圳"
+  ],
+  "recorded": "2026-12-28T18:46:52+08:00",
+  "origin": "szse-daily",
+  "publisher": "深圳证券交易所",
+  "url": "https://www.szse.cn/api/market/ssjjhq/getHistoryData?marketId=1&code=399001&cycleType=32",
+  "locator": "399001，data.picupdata 数组的日期与第3列收盘值。日期取本次使用的最后交易日，2026-12-28核录，接口窗口滚动。"
+}

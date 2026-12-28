@@ -1,0 +1,15 @@
+{
+  "id": "edge-con-retail-pred-share-q1",
+  "type": "关系",
+  "from": "con-retail",
+  "to": "pred-share-q1",
+  "relation": "支持",
+  "kind": "推论",
+  "basis": "政策设有观察期，其长度没有官方时间表，一季度判断须单列检验。",
+  "sources": [
+    "src-tax-qa",
+    "src-tax25"
+  ],
+  "created": "2026-12-28T18:50:32+08:00",
+  "strength": "间接证据"
+}

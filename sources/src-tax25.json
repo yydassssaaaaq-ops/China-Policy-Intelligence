@@ -1,0 +1,21 @@
+{
+  "id": "src-tax25",
+  "type": "证据",
+  "title": "总局第25号征管公告",
+  "date": "2026-12-14",
+  "publisher": "国家税务总局",
+  "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5254274/content.html",
+  "locator": "国家税务总局公告2026年第25号，第一至六条",
+  "origin": "tax25",
+  "summary": "明确开票、申报、注销和表单切换。",
+  "grade": null,
+  "strength": "官方原文",
+  "sources": [],
+  "tags": [
+    "消费税"
+  ],
+  "regions": [
+    "全国"
+  ],
+  "recorded": "2026-12-28T18:47:17+08:00"
+}

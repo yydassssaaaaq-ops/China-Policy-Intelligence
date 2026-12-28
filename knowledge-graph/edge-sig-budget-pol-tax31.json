@@ -1,0 +1,15 @@
+{
+  "id": "edge-sig-budget-pol-tax31",
+  "type": "关系",
+  "from": "sig-budget",
+  "to": "pol-tax31",
+  "relation": "已验证",
+  "kind": "事实",
+  "basis": "部分品目后移的方向被明文规定，3月未披露具体名单。",
+  "sources": [
+    "src-march",
+    "src-tax31"
+  ],
+  "created": "2026-12-28T18:50:32+08:00",
+  "strength": "官方原文"
+}

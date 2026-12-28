@@ -1,0 +1,15 @@
+{
+  "id": "edge-pol-car3-pol-tax31",
+  "type": "关系",
+  "from": "pol-car3",
+  "to": "pol-tax31",
+  "relation": "时间先后",
+  "kind": "事实",
+  "basis": "31号公告第七条第九项规定旧公告在实施时同时废止。",
+  "sources": [
+    "src-car3",
+    "src-tax31"
+  ],
+  "created": "2026-12-28T18:50:32+08:00",
+  "strength": "官方原文"
+}

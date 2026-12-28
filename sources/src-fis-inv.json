@@ -1,0 +1,22 @@
+{
+  "id": "src-fis-inv",
+  "type": "证据",
+  "title": "2026 年前 11 个月全国固定资产投资",
+  "date": "2026-12-15",
+  "summary": "基础设施投资含电力、燃气、供水、运输、信息传输相关行业等，增速按可比口径计算。",
+  "grade": null,
+  "strength": "公开统计",
+  "sources": [],
+  "tags": [
+    "基建",
+    "投资"
+  ],
+  "regions": [
+    "全国"
+  ],
+  "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966082.html",
+  "publisher": "国家统计局",
+  "origin": "nbs-invest-202611",
+  "locator": "基础设施投资段及附注 1、7",
+  "recorded": "2026-12-28T18:45:57+08:00"
+}

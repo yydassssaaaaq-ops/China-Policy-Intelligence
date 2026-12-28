@@ -1,0 +1,15 @@
+{
+  "id": "edge-fis-prior-fis-land",
+  "type": "关系",
+  "from": "fis-prior",
+  "to": "fis-land",
+  "relation": "时间先后",
+  "kind": "事实",
+  "basis": "前十月和前十一月累计值有重叠，不能相加。",
+  "sources": [
+    "src-fis-2610",
+    "src-fis-2611"
+  ],
+  "created": "2026-12-28T18:50:32+08:00",
+  "strength": "公开统计"
+}

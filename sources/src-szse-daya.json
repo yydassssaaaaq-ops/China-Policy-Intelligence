@@ -1,0 +1,22 @@
+{
+  "id": "src-szse-daya",
+  "type": "证据",
+  "title": "深交所日线 · 大亚圣象",
+  "date": "2026-12-15",
+  "summary": "2026-12-09、10、11、14、15收盘分别为4.61、5.07、5.16、5.38、5.20元人民币。10日涨9.98%，早于财政部网页标注的14日。",
+  "grade": null,
+  "strength": "公开统计",
+  "sources": [],
+  "tags": [
+    "市场行情",
+    "大亚圣象"
+  ],
+  "regions": [
+    "深圳"
+  ],
+  "recorded": "2026-12-28T18:46:52+08:00",
+  "origin": "szse-daily",
+  "publisher": "深圳证券交易所",
+  "url": "https://www.szse.cn/api/market/ssjjhq/getHistoryData?marketId=1&code=000910&cycleType=32",
+  "locator": "000910，data.picupdata 数组的日期与第3列收盘值。日期取本次使用的最后交易日，2026-12-28核录，接口窗口滚动。"
+}

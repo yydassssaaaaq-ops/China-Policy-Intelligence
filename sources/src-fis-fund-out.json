@@ -1,0 +1,24 @@
+{
+  "id": "src-fis-fund-out",
+  "type": "证据",
+  "title": "2025 年地方政府性基金支出决算表",
+  "date": "2026-09-16",
+  "summary": "土地出让相关支出的用途包含补偿、土地开发与农业农村等。",
+  "grade": null,
+  "strength": "公开统计",
+  "sources": [],
+  "tags": [
+    "土地出让",
+    "地方财力",
+    "政府性基金",
+    "决算"
+  ],
+  "regions": [
+    "全国"
+  ],
+  "url": "https://yss.mof.gov.cn/2025zyjs/202609/t20260916_3997519.htm",
+  "publisher": "财政部预算司",
+  "origin": "mof-2025-final",
+  "locator": "第六至八项、注 1，取决算数",
+  "recorded": "2026-12-28T18:46:38+08:00"
+}

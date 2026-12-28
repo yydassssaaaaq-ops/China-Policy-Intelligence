@@ -1,0 +1,23 @@
+{
+  "id": "src-fis-central",
+  "type": "证据",
+  "title": "2025 年中央一般公共预算收入决算表",
+  "date": "2026-07-16",
+  "summary": "中央决算列明国内消费税。与全国决算同属财政决算体系，用于核对收入归属。",
+  "grade": null,
+  "strength": "公开统计",
+  "sources": [],
+  "tags": [
+    "消费税",
+    "决算",
+    "收入划分"
+  ],
+  "regions": [
+    "全国"
+  ],
+  "url": "https://yss.mof.gov.cn/2025zyjs/202607/t20260716_3993605.htm",
+  "publisher": "财政部预算司",
+  "origin": "mof-2025-final",
+  "locator": "国内消费税行、中央一般公共预算收入行，取决算列",
+  "recorded": "2026-12-28T18:45:57+08:00"
+}

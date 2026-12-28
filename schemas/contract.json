@@ -1,0 +1,91 @@
+{
+  "timezone": "Asia/Shanghai",
+  "folders": {
+    "政策": "events",
+    "事件": "events",
+    "信号": "signals",
+    "企业": "companies",
+    "产业": "industries",
+    "地区": "regions",
+    "财政数据": "macro",
+    "宏观数据": "macro",
+    "证据": "sources",
+    "结论": "conclusions",
+    "假设": "hypotheses",
+    "预测": "forecasts",
+    "验证": "verification",
+    "关系": "knowledge-graph"
+  },
+  "base": "id type title date summary grade strength sources tags regions recorded",
+  "event": "document formed published occurred effective discovered checked issuer level change certainty status finding uncertainty analysis",
+  "research": "events chain support counter alternatives confidence reason effects verify falsify status",
+  "required": {
+    "证据": "publisher url origin locator",
+    "企业": "code exchange industry position exposure revenue profit cashflow positive negative indirect competition market priced_in degree uncertainty",
+    "财政数据": "metrics",
+    "宏观数据": "metrics",
+    "预测": "proposed evidence condition start end confidence reason indicator falsify rubric",
+    "验证": "target outcome actual method",
+    "关系": "id type from to relation kind basis sources created strength"
+  },
+  "strength": [
+    "官方原文",
+    "公开统计",
+    "企业财报",
+    "可靠媒体",
+    "间接证据",
+    "未经核实"
+  ],
+  "certainty": [
+    "已正式发布",
+    "已通过但尚未生效",
+    "正式征求意见",
+    "有实质依据的政策前兆",
+    "独立研究假设",
+    "未经证实"
+  ],
+  "level": [
+    "中央",
+    "部委",
+    "省",
+    "市",
+    "县",
+    "其他"
+  ],
+  "relation": [
+    "支持",
+    "反驳",
+    "可能导致",
+    "影响",
+    "依赖",
+    "替代",
+    "时间先后",
+    "关联",
+    "来源于",
+    "已验证",
+    "已证伪"
+  ],
+  "kind": [
+    "事实",
+    "统计关联",
+    "推论",
+    "因果假设"
+  ],
+  "outcome": [
+    "验证成功",
+    "部分成立",
+    "预测失败",
+    "证据不足，无法判断"
+  ],
+  "change_kind": [
+    "加强",
+    "削弱",
+    "证伪",
+    "修正"
+  ],
+  "confidence": [
+    "高",
+    "中",
+    "低"
+  ]
+}

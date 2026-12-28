@@ -1,0 +1,23 @@
+{
+  "id": "src-fis-hb-list",
+  "type": "证据",
+  "title": "湖北省 2026 年度算力券拟兑付公示",
+  "date": "2026-12-02",
+  "summary": "审核后公示拟兑付对象及金额，公示期为 12 月 2 日至 8 日。",
+  "grade": null,
+  "strength": "官方原文",
+  "sources": [],
+  "tags": [
+    "人工智能",
+    "算力",
+    "地方财力"
+  ],
+  "regions": [
+    "湖北省"
+  ],
+  "url": "https://sjj.hubei.gov.cn/bmdt/tzgg/202612/t20261202_6139476.shtml",
+  "publisher": "湖北省数据局",
+  "origin": "hb-compute-2026-list",
+  "locator": "附件序号 1 至 65，拟兑付金额（万元）列",
+  "recorded": "2026-12-28T18:45:57+08:00"
+}

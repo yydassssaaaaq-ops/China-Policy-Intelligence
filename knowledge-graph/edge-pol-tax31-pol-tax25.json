@@ -1,0 +1,15 @@
+{
+  "id": "edge-pol-tax31-pol-tax25",
+  "type": "关系",
+  "from": "pol-tax31",
+  "to": "pol-tax25",
+  "relation": "影响",
+  "kind": "事实",
+  "basis": "25号开篇以31号为依据制定征管配套，方向由正文确定，同日发布不推断时分。",
+  "sources": [
+    "src-tax25",
+    "src-tax31"
+  ],
+  "created": "2026-12-28T18:50:32+08:00",
+  "strength": "官方原文"
+}

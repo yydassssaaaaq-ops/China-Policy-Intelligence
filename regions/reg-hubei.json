@@ -1,0 +1,21 @@
+{
+  "id": "reg-hubei",
+  "type": "地区",
+  "title": "湖北省算力券观察样本",
+  "summary": "只观察省级算力券公示的项目与资金状态，不向全国外推。",
+  "date": "2026-12-28",
+  "recorded": "2026-12-28T18:50:04+08:00",
+  "grade": null,
+  "strength": "官方原文",
+  "sources": [
+    "src-fis-hb-rule",
+    "src-fis-hb-list"
+  ],
+  "tags": [
+    "算力",
+    "地方财力"
+  ],
+  "regions": [
+    "湖北省"
+  ]
+}

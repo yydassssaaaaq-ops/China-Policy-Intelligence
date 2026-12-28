@@ -1,0 +1,14 @@
+{
+  "id": "edge-reg-hubei-fis-ai",
+  "type": "关系",
+  "from": "reg-hubei",
+  "to": "fis-ai",
+  "relation": "关联",
+  "kind": "事实",
+  "basis": "湖北公示仅给出拟兑付名单，未代表全国。",
+  "sources": [
+    "src-fis-hb-list"
+  ],
+  "created": "2026-12-28T18:50:32+08:00",
+  "strength": "官方原文"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "edge-ind-floor-co-daya",
+  "type": "关系",
+  "from": "ind-floor",
+  "to": "co-daya",
+  "relation": "可能导致",
+  "kind": "因果假设",
+  "basis": "有消费税发生额，节税空间受原完税品种和价格竞争约束。",
+  "sources": [
+    "src-tax-qa",
+    "src-co-daya"
+  ],
+  "created": "2026-12-28T18:50:32+08:00",
+  "strength": "间接证据"
+}

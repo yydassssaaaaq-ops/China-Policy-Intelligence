@@ -1,0 +1,15 @@
+{
+  "id": "edge-fis-land-final-fis-prior",
+  "type": "关系",
+  "from": "fis-land-final",
+  "to": "fis-prior",
+  "relation": "时间先后",
+  "kind": "事实",
+  "basis": "上年决算后发布本年前十月执行数据，累计期间不同，只看同比方向。",
+  "sources": [
+    "src-fis-fund-in",
+    "src-fis-2610"
+  ],
+  "created": "2026-12-28T18:50:32+08:00",
+  "strength": "公开统计"
+}

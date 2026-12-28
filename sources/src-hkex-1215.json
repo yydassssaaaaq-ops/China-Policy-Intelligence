@@ -1,0 +1,24 @@
+{
+  "id": "src-hkex-1215",
+  "type": "证据",
+  "title": "港交所日报 2026-12-15",
+  "date": "2026-12-15",
+  "summary": "2026-12-14 至 12-15 收盘，01929 从12.01至11.96港元，00881 从1.560至1.505港元，恒生指数从22,332.37至22,126.36点。",
+  "grade": null,
+  "strength": "公开统计",
+  "sources": [],
+  "tags": [
+    "市场行情",
+    "中升集团",
+    "周大福",
+    "恒生指数"
+  ],
+  "regions": [
+    "香港"
+  ],
+  "recorded": "2026-12-28T18:46:52+08:00",
+  "origin": "hkex-daily",
+  "publisher": "香港交易及结算所有限公司",
+  "url": "https://www.hkex.com.hk/eng/stat/smstat/dayquot/d261215e.htm",
+  "locator": "指数栏 HANG SENG INDEX，QUOTATIONS 第881、1929号，PRV.CLO. 与其下方 CLOSING 两行"
+}

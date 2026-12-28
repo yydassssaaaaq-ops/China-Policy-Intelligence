@@ -1,0 +1,39 @@
+{
+  "as_of": "2026-12-28T18:50:32+08:00",
+  "conflicts": [
+    {
+      "ids": [
+        "src-tax-qa",
+        "src-tax31"
+      ],
+      "proposition": "新制游艇长度下限是否包含5米",
+      "review": "核对口径、版本及适用边界",
+      "values": [
+        "第二问先称超过5米，后文又从5米起列税档",
+        "含"
+      ]
+    },
+    {
+      "ids": [
+        "src-tax31",
+        "src-tax31-tj"
+      ],
+      "proposition": "31号公告页面所标发布日期",
+      "review": "核对口径、版本及适用边界",
+      "values": [
+        "2026-12-14",
+        "2026-12-13"
+      ]
+    }
+  ],
+  "forecasts": [
+    {
+      "actual": null,
+      "end": "2027-03-31",
+      "id": "pred-share-q1",
+      "needs_review": false,
+      "outcome": "尚未到达验证时间",
+      "version_of": null
+    }
+  ]
+}

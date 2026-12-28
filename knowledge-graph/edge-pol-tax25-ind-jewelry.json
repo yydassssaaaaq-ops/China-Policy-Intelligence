@@ -1,0 +1,14 @@
+{
+  "id": "edge-pol-tax25-ind-jewelry",
+  "type": "关系",
+  "from": "pol-tax25",
+  "to": "ind-jewelry",
+  "relation": "影响",
+  "kind": "事实",
+  "basis": "特定业务发票标签及销售情况表要求区分零售、非零售和二手。",
+  "sources": [
+    "src-tax25"
+  ],
+  "created": "2026-12-28T18:50:32+08:00",
+  "strength": "官方原文"
+}

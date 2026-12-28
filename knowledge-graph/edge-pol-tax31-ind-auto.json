@@ -1,0 +1,15 @@
+{
+  "id": "edge-pol-tax31-ind-auto",
+  "type": "关系",
+  "from": "pol-tax31",
+  "to": "ind-auto",
+  "relation": "影响",
+  "kind": "事实",
+  "basis": "应税小汽车零售、自用及附加收费规则改变申报主体和税基。",
+  "sources": [
+    "src-tax31",
+    "src-tax-faq"
+  ],
+  "created": "2026-12-28T18:50:32+08:00",
+  "strength": "官方原文"
+}

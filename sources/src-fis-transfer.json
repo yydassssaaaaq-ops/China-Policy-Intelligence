@@ -1,0 +1,24 @@
+{
+  "id": "src-fis-transfer",
+  "type": "证据",
+  "title": "2026 年中央对地方转移支付预算说明",
+  "date": "2026-03-24",
+  "summary": "列明对地方转移支付安排与均衡性转移支付、基建支出等分项。",
+  "grade": null,
+  "strength": "官方原文",
+  "sources": [],
+  "tags": [
+    "地方财力",
+    "预算",
+    "转移支付",
+    "基建"
+  ],
+  "regions": [
+    "全国"
+  ],
+  "url": "https://yss.mof.gov.cn/2026zyczys/202603/t20260324_3986013.htm",
+  "publisher": "财政部预算司",
+  "origin": "mof-2026-budget",
+  "locator": "首段、第一部分第 1 项、末项基建支出",
+  "recorded": "2026-12-28T18:45:57+08:00"
+}

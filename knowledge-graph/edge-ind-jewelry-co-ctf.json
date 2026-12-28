@@ -1,0 +1,15 @@
+{
+  "id": "edge-ind-jewelry-co-ctf",
+  "type": "关系",
+  "from": "ind-jewelry",
+  "to": "co-ctf",
+  "relation": "可能导致",
+  "kind": "因果假设",
+  "basis": "内地终端与加盟渠道的纳税主体不同，未披露存货中适用品种比重。",
+  "sources": [
+    "src-tax31",
+    "src-co-ctf"
+  ],
+  "created": "2026-12-28T18:50:32+08:00",
+  "strength": "间接证据"
+}

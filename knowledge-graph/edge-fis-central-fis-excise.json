@@ -1,0 +1,15 @@
+{
+  "id": "edge-fis-central-fis-excise",
+  "type": "关系",
+  "from": "fis-central",
+  "to": "fis-excise",
+  "relation": "关联",
+  "kind": "事实",
+  "basis": "国内消费税同一税种，决算与执行统计期不同，不据此计算同比。",
+  "sources": [
+    "src-fis-central",
+    "src-fis-2611"
+  ],
+  "created": "2026-12-28T18:50:32+08:00",
+  "strength": "公开统计"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "src-fis-info",
+  "type": "证据",
+  "title": "统计局解读前 11 个月投资数据",
+  "date": "2026-12-15",
+  "summary": "信息服务业投资涵盖人工智能相关领域。同一统计调查的解读，不能另算一份独立观测。",
+  "grade": null,
+  "strength": "公开统计",
+  "sources": [],
+  "tags": [
+    "人工智能",
+    "投资",
+    "算力"
+  ],
+  "regions": [
+    "全国"
+  ],
+  "url": "https://www.stats.gov.cn/sj/sjjd/202612/t20261215_1966089.html",
+  "publisher": "国家统计局投资司",
+  "origin": "nbs-invest-202611",
+  "locator": "高技术服务业投资段",
+  "recorded": "2026-12-28T18:45:57+08:00"
+}

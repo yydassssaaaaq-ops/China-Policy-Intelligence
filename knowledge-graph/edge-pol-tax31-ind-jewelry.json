@@ -1,0 +1,15 @@
+{
+  "id": "edge-pol-tax31-ind-jewelry",
+  "type": "关系",
+  "from": "pol-tax31",
+  "to": "ind-jewelry",
+  "relation": "影响",
+  "kind": "事实",
+  "basis": "原其他类仍在范围内的珠宝零售按5%，存货按完税状态和时点衔接。",
+  "sources": [
+    "src-tax31",
+    "src-tax-faq"
+  ],
+  "created": "2026-12-28T18:50:32+08:00",
+  "strength": "官方原文"
+}

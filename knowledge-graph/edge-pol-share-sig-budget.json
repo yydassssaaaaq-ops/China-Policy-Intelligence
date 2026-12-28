@@ -1,0 +1,15 @@
+{
+  "id": "edge-pol-share-sig-budget",
+  "type": "关系",
+  "from": "pol-share",
+  "to": "sig-budget",
+  "relation": "时间先后",
+  "kind": "事实",
+  "basis": "长期方案在先，2026年预算审查再提部分品目。时序不证明唯一政策动因。",
+  "sources": [
+    "src-share",
+    "src-march"
+  ],
+  "created": "2026-12-28T18:50:32+08:00",
+  "strength": "官方原文"
+}
