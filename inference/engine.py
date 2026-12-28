@@ -157,6 +157,7 @@ def evaluation(db, day):
     for r in sorted(forecasts, key=lambda n:(n["end"], n["id"])):
         answer = results.get(r["id"])
         due = day > r["end"]
+        outcome = answer["outcome"] if answer else ("证据不足，无法判断" if due else "尚未到达验证时间")
         yield {"id":r["id"],"end":r["end"],"version_of":r.get("revises"),
-               "outcome":answer["outcome"] if answer else ("证据不足，无法判断" if due else "尚未到达验证时间"),
-               "actual":answer["actual"] if answer else None, "needs_review":due and not answer}
+               "outcome":outcome, "actual":answer["actual"] if answer else None,
+               "needs_review":due and outcome == "证据不足，无法判断"}

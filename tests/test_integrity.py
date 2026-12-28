@@ -163,3 +163,19 @@ class IntegrityTests(TestCase):
         self.assertEqual([], list(evaluation(self.db, p["date"])))
         self.assertIsNone(next(evaluation(self.db, v["date"]))["actual"])
         self.assertEqual(v["actual"], next(evaluation(self.db, "2026-12-16"))["actual"])
+
+    def test_daily_review_revisits_inconclusive_verdict_until_resolved(self):
+        _, _, verdict = self.backdated_fixture()
+        verdict.update(outcome="证据不足，无法判断", actual="缺少执行口径")
+        self.db["test-updated-verdict"] = dict(
+            verdict, id="test-updated-verdict", revises=verdict["id"],
+            revision_reason="复核执行口径", outcome="部分成立", actual="仅部分范围成立",
+            date="2026-12-17", recorded="2026-12-17T11:00:00+08:00")
+        validate(self.db)
+        pending = next(evaluation(self.db, "2026-12-16"))
+        self.assertTrue(pending["needs_review"])
+        self.assertEqual(pending["actual"], "缺少执行口径")
+        resolved = list(evaluation(self.db, "2026-12-17"))
+        self.assertEqual(len(resolved), 1)
+        self.assertFalse(resolved[0]["needs_review"])
+        self.assertEqual(resolved[0]["outcome"], "部分成立")
