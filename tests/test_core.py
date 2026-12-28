@@ -127,7 +127,7 @@ class Research(unittest.TestCase):
 
     def test_counter_revision(self):
         # 使用源的真实入库时点模拟先后两次研究，不向生产库写入。
-        db = deepcopy(self.db)
+        db = deepcopy({k:v for k,v in self.db.items() if stamp(v) <= stamp(self.db["hyp-pressure"])})
         old = db["hyp-pressure"]
         old["counter"].remove("fis-budget")
         old["recorded"] = (stamp(old)-timedelta(seconds=1)).isoformat()
@@ -135,11 +135,22 @@ class Research(unittest.TestCase):
                    revision_reason="增加地方一般公共预算本级增长反例",status="受削弱")
         db[new["id"]] = new
         g = graph(validate(db))
+        nodes = {n["id"]:n for n in g["nodes"]}
+        self.assertEqual(nodes[old["id"]]["superseded_by"],new["id"])
+        self.assertEqual(nodes[new["id"]]["first_proposed"], old["recorded"])
         self.assertIn(("fis-budget",new["id"],"反驳"), [(e["from"],e["to"],e["relation"]) for e in g["edges"]])
         self.assertNotIn("fis-budget",old["counter"])
         new["counter"] = old["counter"]
         with self.assertRaisesRegex(ValueError,"新增"):
             validate(db)
+
+    def test_review_follows_explicit_edges_without_promoting_them(self):
+        report = candidates(self.db,"pol-tax31")
+        hits = {r["id"]:r for r in report["candidates"]}
+        self.assertTrue(hits["ind-auto"]["direct"])
+        self.assertIn("ind-auto",hits["co-zhongsheng"]["via"])
+        self.assertNotIn("src-tax31",hits["co-ctf"]["via"])
+        self.assertTrue(report["review_only"])
 
     def test_forecast_and_outcomes(self):
         # 下列时间和结果仅用于测试多版本、到期和评分路径。

@@ -10,11 +10,20 @@ def origins(db, r):
 
 def graph(db):
     nodes, edges = [], []
+    successors = {r["revises"]: r["id"] for r in db.values() if "revises" in r}
+    first = {}
+    for r in sorted(db.values(), key=stamp):
+        first[r["id"]] = first[r["revises"]] if "revises" in r else r["id"]
     for k, r in sorted(db.items()):
         if r["type"] == "关系":
             edges.append(r)
             continue
-        nodes.append(dict(r, path=path_for(r).as_posix(), origins=origins(db, r)))
+        node = dict(r, path=path_for(r).as_posix(), origins=origins(db, r))
+        if r["type"] in RESEARCH:
+            node["first_proposed"] = db[first[k]]["recorded"]
+        if k in successors:
+            node["superseded_by"] = successors[k]
+        nodes.append(node)
 
         def connect(i, relation, kind, basis, sources):
             edges.append({"id": f"{i}:{relation}:{k}", "from": i, "to": k,
@@ -41,7 +50,6 @@ def graph(db):
             connect(r["revises"], "关联", "事实", "修订沿革 · " + r["revision_reason"],
                     r["sources"] or [k])
     focus = "con-retail" if "con-retail" in db else next((n["id"] for n in nodes if n["type"] in RESEARCH), None)
-    successors = {r["revises"]: r["id"] for r in db.values() if "revises" in r}
     while focus in successors:
         focus = successors[focus]
     return {"nodes": nodes, "edges": edges, "focus": focus or nodes[0]["id"],
@@ -82,6 +90,19 @@ def candidates(db, key):
     """不读取标题或正文。实体、已审路径、同口径观测或可连接的机制是主要触发条件。"""
     x = db[key]
     others = [y for i, y in sorted(db.items()) if i != key and y["type"] not in ("证据","关系")]
+    # 只使用已登记业务关系扩展两跳。共引一个网址不在这里制造路径。
+    neighbors = {}
+    for r in db.values():
+        if r["type"] == "关系":
+            pairs = [(r["from"],r["to"])]
+        else:
+            pairs = [(r["id"], i) for field in ("events","support","counter","conflicts")
+                     for i in r.get(field, [])]
+        for a, b in pairs:
+            if "证据" not in (db[a]["type"], db[b]["type"]):
+                neighbors.setdefault(a, set()).add(b)
+                neighbors.setdefault(b, set()).add(a)
+    adjacent = neighbors.get(key, set())
     ranked = []
     for y in others:
         i = y["id"]
@@ -90,20 +111,21 @@ def candidates(db, key):
         overlap = sorted({k[:3] for k in measurements(x)} & {k[:3] for k in measurements(y)})
         paths = flow(x, y) + flow(y, x)
         diffs = conflicts(x, y)
-        direct = any(v in n.get(f, []) for v,n in ((key,y),(i,x)) for f in ("events","support","counter"))
+        direct = i in adjacent
+        via = sorted(adjacent & neighbors.get(i, set()))
         reused = set(origins(db,x)) & set(origins(db,y))
         geo = set(x["regions"]) & set(y["regions"])
         # 两个受控主题加上时序或地域条件可召回背景，不赋予方向。
         background = len(shared) >= 2 and (earlier(x,y) or earlier(y,x) or not geo)
-        if not (direct or entities or paths or overlap or diffs or background or (reused and shared)):
+        if not (direct or via or entities or paths or overlap or diffs or background or (reused and shared)):
             continue
         score = 10*bool(diffs) + 6*bool(paths) + 5*direct + 4*bool(overlap) + 3*bool(entities)
-        score += min(3,len(shared)) + bool(geo) + bool(earlier(y,x))
+        score += min(3,len(shared)) + bool(geo) + bool(earlier(y,x)) + 2*bool(via)
         ranked.append({"id":i, "title":y["title"], "priority":score, "mechanisms":paths,
                        "entities":entities, "facets":shared, "metrics":overlap, "conflicts":diffs,
                        "time":"在先" if earlier(y,x) else "在后" if earlier(x,y) else "重叠或不明",
                        "region":"范围相交" if geo else "跨范围核查",
-                       "shared_origins":sorted(reused), "direct":direct,
+                       "shared_origins":sorted(reused), "direct":direct, "via":via,
                        "review":"复核旧结论" if y["type"] in RESEARCH else "核对适用范围及反例"})
     # 探索任一位置含本次输入的两段机制链，旧节点可被新中介重新激活。
     linked = [x, *others]

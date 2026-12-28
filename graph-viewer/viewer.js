@@ -424,6 +424,15 @@ function detailsHeader(title) {
 }
 function nodeInfo(n) {
   let out = '';
+  if (n.superseded_by) out += '<h3>这是历史版本</h3>'+entry(byId.get(n.superseded_by),'查看后续版');
+  if (n.revises) out += '<h3>修订沿革</h3>'+entry(byId.get(n.revises),'上一版')+
+    fields([['修订方向',n.change_kind],['修订依据',n.revision_reason]]);
+  if (n.type === '验证') out += '<h3>原始预测</h3>'+entry(byId.get(n.target))+
+    fields([['判定',n.outcome],['实际结果',n.actual],['验证方法',n.method]]);
+  if (n.type === '预测') {
+    const verdicts = graph.nodes.filter(v=>v.type==='验证' && v.target===n.id && !v.superseded_by);
+    if (verdicts.length) out += '<h3>验证记录</h3>'+verdicts.map(v=>entry(v,v.outcome)).join('');
+  }
   if (list(n.chain).length) {
     out += `<h3>推导链路</h3><ol class="steps">${list(n.chain).map(step =>
       `<li>${byId.has(step) ? entry(byId.get(step)) : esc(str(step))}</li>`).join('')}</ol>`;
@@ -443,7 +452,8 @@ function nodeInfo(n) {
     ['影响程度',n.degree], ['提出时间',n.proposed], ['窗口开始',n.start], ['窗口结束',n.end], ['成立条件',n.condition],
     ['判断依据',n.reason], ['其他解释', n.alternatives], ['后续影响', n.effects], ['验证条件',n.verify],
     ['可核指标',n.indicator], ['证伪条件',n.falsify], ['评价规则',n.rubric], ['不确定性',n.uncertainty],
-    ['首次发现',n.discovered], ['最近核实',n.checked], ['记录时间',n.recorded], ['记录编号',n.id]
+    ['首次发现',n.discovered], ['最近核实',n.checked], ['首次提出',n.first_proposed],
+    [n.first_proposed?'本版更新':'记录时间',n.recorded], ['记录编号',n.id]
   ]);
   if (n.claims) out += '<h3>可核对的事实</h3>'+fields(Object.entries(n.claims));
   if (n.metrics?.length) out += `<h3>数据指标</h3><div class="metrics">${n.metrics.map(m =>
@@ -510,7 +520,7 @@ function showIndex(conclusions) {
     const type = $('#kind')?.value;
     const hits = pool.filter(n => (!type || type===n.type) && (!needle || JSON.stringify(Object.values(n)).toLowerCase().includes(needle)));
     $('#hits').innerHTML = `<small>匹配 ${hits.length} 项 · 选择记录后清除筛选并聚焦</small>` +
-      hits.map(n => entry(n, conclusions ? str(n.confidence) : '')).join('');
+      hits.map(n => entry(n, n.superseded_by ? '历史版本' : conclusions ? str(n.confidence) : '')).join('');
   }
   input.oninput = results;
   input.onkeydown = event => { if (event.key === 'Enter' && !event.isComposing) $('#hits button')?.click(); };

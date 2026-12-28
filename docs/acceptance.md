@@ -20,4 +20,10 @@ Python 3.14、Git 2.56、独立 Chromium。核心包只用标准库。首案基�
 
 [仓库](https://github.com/yydassssaaaaq-ops/China-Policy-Intelligence) · [构建历史](https://github.com/yydassssaaaaq-ops/China-Policy-Intelligence/actions/workflows/research.yml) · [图谱](https://yydassssaaaaq-ops.github.io/China-Policy-Intelligence/)
 
-复核者应从公开仓库克隆空白副本，按[接手手册](maintenance.md)复现幂等和校验，再对 Pages 地址执行同一浏览器验收。外链可用性会变化，自动化只检验资料结构和引用闭合。税务网站对部分直连请求有限制，原文及同源转载可互校。
+首个公开提交 [8a5bf26](https://github.com/yydassssaaaaq-ops/China-Policy-Intelligence/commit/8a5bf261230838fec11bcad8c9c79143adb8cbf0) 的 [GitHub 远端检查与部署](https://github.com/yydassssaaaaq-ops/China-Policy-Intelligence/actions/runs/52280237456) 成功。匿名访问仓库首页和 Pages 的 HTML、JS、CSS、数据文件均返回 HTTP 200。对比换行归一化后的文本，四个站点文件与工作区一致。对线上地址运行浏览器验收，桌面和手机尺寸均通过。
+
+独立接手者禁用凭据助手，从公开地址克隆至临时目录，阅读 README、研究协议、交接与维护说明。检查、重建和 24 项测试通过，预演及两次实际重投均返回 unchanged，工作树无变化。12 月 14 日 09:00 快照能看到前十月财政通报，不含公告、天津副本或前 11 月通报。接手者正确识别了核查 1 月施行、珠宝过渡和一季度到期预测的任务。
+
+随后又补测了经已审业务关系检索两跳历史记录，核心测试增至 **25 项**。隔离副本通过实际 ingest 新增一份带反例的结论修订，用 Chromium 验证默认显示新版、可跳回旧版及返回新版，修订理由和新反例可见。试验记录未写入正式库。
+
+外链可用性会变化，自动化只检验资料结构和引用闭合。税务网站对部分直连请求有限制，原文及同源转载可互校。完整复核方法见[接手手册](maintenance.md)。
