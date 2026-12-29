@@ -1,0 +1,15 @@
+{
+  "basis": "若新购可独立申请，同车置换相对新购的补助差可能影响旧车交售。残值和厂商专属折扣可能抵消。",
+  "created": "2026-12-29T21:08:30+08:00",
+  "from": "pol-renew-27",
+  "id": "edge-pol-renew-27-ind-auto",
+  "kind": "因果假设",
+  "relation": "可能导致",
+  "sources": [
+    "src-renew-table-27",
+    "src-renew-plan"
+  ],
+  "strength": "间接证据",
+  "to": "ind-auto",
+  "type": "关系"
+}

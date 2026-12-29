@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-29",
+  "grade": null,
+  "id": "src-hkex-1229",
+  "locator": "29 DEC 2026，HANG SENG INDEX前收及下午收盘，QUOTATIONS 881左列上下两行",
+  "origin": "hkex-daily",
+  "publisher": "香港交易及结算所有限公司",
+  "recorded": "2026-12-29T21:08:30+08:00",
+  "regions": [
+    "香港"
+  ],
+  "sources": [],
+  "strength": "公开统计",
+  "summary": "中升集团前收1.405、收盘1.435港元，恒指前收22383.55、收盘22496.09点。",
+  "tags": [
+    "中升集团",
+    "市场行情",
+    "恒生指数"
+  ],
+  "title": "港交所日报 2026-12-29",
+  "type": "证据",
+  "url": "https://www.hkex.com.hk/eng/stat/smstat/dayquot/d261229e.htm"
+}

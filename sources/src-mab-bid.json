@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-29",
+  "grade": null,
+  "id": "src-mab-bid",
+  "locator": "首段、保障供应段及末段，取正文拟中选口径",
+  "origin": "nhsa-mab-261229",
+  "publisher": "国家医疗保障局",
+  "recorded": "2026-12-29T21:08:30+08:00",
+  "regions": [
+    "全国"
+  ],
+  "sources": [],
+  "strength": "官方原文",
+  "summary": "8个品种、50个投标产品、45个产品拟中选。单家约定量受品种需求与企业产能双重上限约束。",
+  "tags": [
+    "医保",
+    "集采",
+    "生物药"
+  ],
+  "title": "首次单抗类生物药全国联盟采购开标",
+  "type": "证据",
+  "url": "https://www.nhsa.gov.cn/art/2026/12/29/art_14_23797.html"
+}

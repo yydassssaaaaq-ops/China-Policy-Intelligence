@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-28",
+  "grade": null,
+  "id": "src-worker-first",
+  "locator": "首段及末三段，同场会议报道",
+  "origin": "xinhua-npc-26-dec",
+  "publisher": "新华社",
+  "recorded": "2026-12-29T21:08:30+08:00",
+  "regions": [
+    "全国"
+  ],
+  "released_at": "2026-12-28T11:54:01+08:00",
+  "sources": [],
+  "strength": "可靠媒体",
+  "summary": "报道七章51条，涉及技能、贡献与薪酬，鼓励创新激励。",
+  "tags": [
+    "立法",
+    "就业"
+  ],
+  "title": "产业工人队伍建设法草案初审",
+  "type": "证据",
+  "url": "https://www.news.cn/politics/20261228/9694d4c748bf439ab64cdafd9321ab2d/c.html"
+}

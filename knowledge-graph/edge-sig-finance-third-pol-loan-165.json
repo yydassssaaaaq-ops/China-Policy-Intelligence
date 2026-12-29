@@ -1,0 +1,15 @@
+{
+  "basis": "扩围后如经第三方推介贷款，须分别核对最终立法和实际委托。审议稿不构成贴息条件。",
+  "created": "2026-12-29T21:08:30+08:00",
+  "from": "sig-finance-third",
+  "id": "edge-sig-finance-third-pol-loan-165",
+  "kind": "推论",
+  "relation": "关联",
+  "sources": [
+    "src-finance-third",
+    "src-loan-165"
+  ],
+  "strength": "间接证据",
+  "to": "pol-loan-165",
+  "type": "关系"
+}

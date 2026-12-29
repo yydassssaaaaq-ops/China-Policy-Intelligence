@@ -1,0 +1,87 @@
+{
+  "alternatives": [
+    "若新购仅面向特定人群，置换者的可行替代可能为无补助。",
+    "即使差额缩小，旧车残值、厂商置换优惠、融资或季节变化仍可能提高置换占比。"
+  ],
+  "basis": {
+    "co-zhongsheng": "历史新车毛亏限制从新增交易推算渠道利润。",
+    "con-auto-cutoff": "年初旧单、补正与新政申请可能混在一起。",
+    "pol-auto-renew": "旧制仅有两类，旧年二选一条款无法证明新增一档的互斥性。",
+    "pol-loan-165": "贴息依据合规消费与经办渠道，不能直接并入车价补助。",
+    "pol-renew-27": "附件将三类分列，提供比例和上限。",
+    "src-loan-hlj": "旧地方规则已涵盖部分汽车金融公司，新增渠道要逐家比。",
+    "src-renew-plan": "旧年6%一档针对符合条件的燃油乘用车置换。"
+  },
+  "chain": [
+    "按年度重建资格。旧年燃油置换与次年新能源新购的比例、上限相同，不能靠金额识别路径。",
+    "固定同一车型和补助计算车价，先验证是否真能在置换与新购间选择。",
+    "若互斥且均可行，按同价分别封顶后相减。车价18.75万元时置换档先封顶，差额最大3750元。20万元时差额3000元，新购也封顶后为2000元。",
+    "再比较旧车净回收、终端折让和贷款净成本。新增补助交易未必增加车源或经销毛利。"
+  ],
+  "confidence": "中",
+  "counter": [
+    "pol-auto-renew",
+    "con-auto-cutoff",
+    "co-zhongsheng",
+    "src-loan-hlj"
+  ],
+  "date": "2026-12-29",
+  "effects": "将全国补助笔数、旧车流入、融资与门店贡献分开跟踪。",
+  "events": [
+    "pol-auto-renew",
+    "pol-renew-27",
+    "pol-loan-165"
+  ],
+  "falsify": "若资格不重合、可叠加或两档计价基础不同，停止套用该差额。若同店旧车流入未减，不能主张实际分流。",
+  "grade": null,
+  "id": "con-renew-gap",
+  "inputs": [
+    "购车补助分档",
+    "个人贷款贴息"
+  ],
+  "limits": [
+    "pol-auto-renew",
+    "con-auto-cutoff",
+    "co-zhongsheng",
+    "src-loan-hlj"
+  ],
+  "reason": "档位与差额可复算，个人能否改选、互斥性及成交响应仍未知。",
+  "recorded": "2026-12-29T21:08:30+08:00",
+  "regions": [
+    "全国"
+  ],
+  "sources": [
+    "src-renew-plan",
+    "src-auto-renew",
+    "src-renew-plan-27",
+    "src-renew-table-27",
+    "src-renew-qa-27",
+    "src-loan-165",
+    "src-loan-1",
+    "src-loan-71",
+    "src-loan-hlj",
+    "src-loan-gd",
+    "src-co-zhongsheng",
+    "src-renew-bj",
+    "src-renew-ta-dec",
+    "src-renew-hrb"
+  ],
+  "status": "条件测算，待细则核对",
+  "strength": "间接证据",
+  "summary": "2027年同价新能源乘用车若两条路径均可行且只能选一档，20万元车置换比新购多3000元。2026年同为6%封顶1.3万元的档位对应燃油车置换。贴息还需另核借款。",
+  "support": [
+    "pol-renew-27",
+    "src-renew-plan",
+    "pol-loan-165"
+  ],
+  "tags": [
+    "汽车",
+    "以旧换新",
+    "贴息",
+    "新能源",
+    "零售"
+  ],
+  "title": "若可改选新购，置换补助的额外激励要看两档差额",
+  "type": "结论",
+  "verify": "先核细则及同一消费者资格，再按开票地、车价带与车型比较旧车转让率、贴息净额及单车毛利。"
+}

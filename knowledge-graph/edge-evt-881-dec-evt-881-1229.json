@@ -1,0 +1,15 @@
+{
+  "basis": "28日收盘与29日前收衔接，均为同一交易所日线。",
+  "created": "2026-12-29T21:08:30+08:00",
+  "from": "evt-881-dec",
+  "id": "edge-evt-881-dec-evt-881-1229",
+  "kind": "事实",
+  "relation": "时间先后",
+  "sources": [
+    "src-hkex-1228",
+    "src-hkex-1229"
+  ],
+  "strength": "公开统计",
+  "to": "evt-881-1229",
+  "type": "关系"
+}

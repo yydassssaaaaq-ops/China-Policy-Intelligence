@@ -1,0 +1,16 @@
+{
+  "basis": "商务部24日仅提优化方向，29日两部门公开年度方案与分档，尚需分领域细则。",
+  "created": "2026-12-29T21:08:30+08:00",
+  "from": "sig-renew-27",
+  "id": "edge-sig-renew-27-pol-renew-27",
+  "kind": "事实",
+  "relation": "时间先后",
+  "sources": [
+    "src-renew-brief-27",
+    "src-renew-plan-27",
+    "src-renew-table-27"
+  ],
+  "strength": "官方原文",
+  "to": "pol-renew-27",
+  "type": "关系"
+}

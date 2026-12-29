@@ -1,0 +1,15 @@
+{
+  "basis": "同一股份代码00881，记录交易日收盘，未作政策归因。",
+  "created": "2026-12-29T21:08:30+08:00",
+  "from": "evt-881-1229",
+  "id": "edge-evt-881-1229-co-zhongsheng",
+  "kind": "事实",
+  "relation": "关联",
+  "sources": [
+    "src-hkex-1229",
+    "src-co-zhongsheng"
+  ],
+  "strength": "公开统计",
+  "to": "co-zhongsheng",
+  "type": "关系"
+}

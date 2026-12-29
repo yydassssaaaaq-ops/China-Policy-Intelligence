@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-29",
+  "grade": null,
+  "id": "src-grid-qa",
+  "locator": "第一问及第三问，页首发布时间",
+  "origin": "nea-113-2026",
+  "publisher": "国家能源局",
+  "recorded": "2026-12-29T21:08:30+08:00",
+  "regions": [
+    "全国"
+  ],
+  "sources": [],
+  "strength": "官方原文",
+  "summary": "旧规范分别覆盖电源、负荷、储能等，整体并网存在空缺。",
+  "tags": [
+    "能源",
+    "新能源",
+    "并网"
+  ],
+  "title": "国家能源局解读整体并网新规范",
+  "type": "证据",
+  "url": "https://www.nea.gov.cn/20261229/6c3afb18d7144fb7b97a7cdd3b617334/c.html"
+}

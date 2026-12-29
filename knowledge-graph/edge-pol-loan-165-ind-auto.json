@@ -1,0 +1,16 @@
+{
+  "basis": "新增经办渠道若带来实际扣息且未被费用抵消，可能改变贷款购车比例。旧渠道已有覆盖。",
+  "created": "2026-12-29T21:08:30+08:00",
+  "from": "pol-loan-165",
+  "id": "edge-pol-loan-165-ind-auto",
+  "kind": "因果假设",
+  "relation": "可能导致",
+  "sources": [
+    "src-loan-165",
+    "src-loan-1",
+    "src-loan-hlj"
+  ],
+  "strength": "间接证据",
+  "to": "ind-auto",
+  "type": "关系"
+}

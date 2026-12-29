@@ -1,11 +1,15 @@
-# 接手清单 · 2026-12-28
+# 接手清单 · 2026-12-29
 
-研究截止日为北京时间 12 月 28 日。先运行 `python policy.py check`、`python policy.py evaluate`、`python policy.py audit`，再看[结论中心](../conclusions/README.md)与[首案](case-2026-12.md)。
+研究截止日为北京时间 12 月 29 日。先运行 `python policy.py check`、`python policy.py evaluate`、`python policy.py audit`，再看[结论中心](../conclusions/README.md)与[首案](case-2026-12.md)。
 
 | 优先级与触发点 | 核查对象 | 动作 |
 |---|---|---|
-| 年末至 1 月 20 日 | [跨年汽车补贴](auto-2026-12.md)与[商务部答问](../signals/sig-renew-27.json) | 查哈尔滨原通知、地方补正期限与中央细则第十一条的衔接、次年细则和未付清算。按开票月和制造批次复核，勿用平台记录代替新制销量 |
-| 全国人大常委会后续审议 | [人工智能法草案初审](../signals/sig-ai-first.json)与[网信办通报](../sources/src-video-clean.json) | 补人大条文与征求意见起止日。12 月 22 日平台整治早于初审，五类合计不能当作 AI 单项。另查金融法、产业工人队伍建设法等议程进展 |
+| 年度办法公布后 | [新能源车三档差额](renew-2027.md)和[贴息](../events/pol-loan-165.json) | 1897 号接续商务部信号，查新购、置换能否改选及计价。核实经办名单、净扣息和首批额度，不套用旧细则 |
+| 公示与实际执行 | [单抗联盟开标](../signals/sig-mab-bid.json) | 核正式名单、逐品种约定量与产能，跟踪约半年后价格执行及过渡期。拟中选不计作销售 |
+| 分省衔接与统计发布 | [电力新业态整体并网](../events/pol-grid-113.json) | 补首发日、存量衔接和合同投资界面。第 5.2 条排除的项目原来是否在利用率分母内，先核样本 |
+| 商务部另发结论时 | [对美两项贸易壁垒调查](../events/evt-trade-us-dec.json) | 12 月 27 日仅确认调查完成，另核认定内容、适用清单与后续措施 |
+| 年末至 1 月 20 日 | [跨年汽车补贴](auto-2026-12.md)与[商务部答问](../signals/sig-renew-27.json) | 查哈尔滨原通知、地方补正期限与中央细则第十一条的衔接、未付清算。按开票月和制造批次复核，勿用平台记录代替新制销量 |
+| 全国人大常委会后续审议 | [人工智能法草案初审](../signals/sig-ai-first.json)与[网信办通报](../sources/src-video-clean.json) | 补人大条文与征求意见起止日。12 月 22 日平台整治早于初审，五类合计不能当作 AI 单项。[金融法三审](../signals/sig-finance-third.json)和[产业工人立法初审](../signals/sig-worker-first.json)均据新华社，核最终文本与生效范围 |
 | 2027-01-01 及首期海关统计 | [关税方案](../events/pol-tariff-27.json)与[附 4 第 121、123 行](https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/P020261228401057836261.pdf) | 钠离子蓄电池由原 8507.8090 部分拆为 8507.8010。先合并可比口径再看进口变化，另查原产地与实际适用税率 |
 | 2027 年预算和分城土地数据 | [转移支付](../signals/sig-local-27.json)与[库存挂钩](../signals/sig-land-27.json) | 区分预算与到账、土地量价与缴款。复算年度比率时注明 [GDP 版本](../macro/mac-gdp-25-final.json) |
 | 首次施行与后续补丁 | 三部门第31号、总局第25号及新问答 | 核对生效、旧库存、二手、进口例外和首个所属期申报表。只到日期不能自动判执行成功 |
