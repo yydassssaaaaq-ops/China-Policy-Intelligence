@@ -1,0 +1,15 @@
+{
+  "basis": "湖北家电家居平台公告在前，全国首批金额公告在后。无湖北到账信息。",
+  "created": "2026-12-30T21:05:30+08:00",
+  "from": "evt-hb-platform",
+  "id": "edge-evt-hb-platform-evt-batch-27",
+  "kind": "事实",
+  "relation": "时间先后",
+  "sources": [
+    "src-renew-hb",
+    "src-batch-27"
+  ],
+  "strength": "官方原文",
+  "to": "evt-batch-27",
+  "type": "关系"
+}

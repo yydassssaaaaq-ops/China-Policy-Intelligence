@@ -1,0 +1,15 @@
+{
+  "basis": "壁挂炉更新仅面向北方特定用户。另查覆盖户数、采暖度日和户均耗气量，政策前全国表观消费不能充当处理组。",
+  "created": "2026-12-30T21:09:18+08:00",
+  "from": "mac-gas-2611",
+  "id": "edge-mac-gas-2611-pol-renew-27",
+  "kind": "推论",
+  "relation": "关联",
+  "sources": [
+    "src-gas-2611",
+    "src-renew-plan-27"
+  ],
+  "strength": "间接证据",
+  "to": "pol-renew-27",
+  "type": "关系"
+}

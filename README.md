@@ -10,6 +10,7 @@
 
 | 想核查的判断 | 从这里进入 |
 |---|---|
+| 首批消费品资金少 36%，汽车要分到多少才能持平 | [三年批次与地方受理](docs/batches-2027.md) · [条件结论](https://yydassssaaaaq-ops.github.io/China-Policy-Intelligence/#con-batch-share) |
 | 20 万元新能源车置换比新购多补多少 | [三档复算、贷款贴息与反例](docs/renew-2027.md) · [条件结论](https://yydassssaaaaq-ops.github.io/China-Policy-Intelligence/#con-renew-gap) |
 | 1 月的补贴申请对应哪一年的车 | [北京、泰安、哈尔滨三地对照](docs/auto-2026-12.md) · [跨年结论](https://yydassssaaaaq-ops.github.io/China-Policy-Intelligence/#con-auto-cutoff) |
 | 2019 年方案、2026 年公告与收入归属 | [主结论的证据链](https://yydassssaaaaq-ops.github.io/China-Policy-Intelligence/#con-retail) |

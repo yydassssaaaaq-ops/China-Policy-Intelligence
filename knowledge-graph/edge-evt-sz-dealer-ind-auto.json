@@ -1,0 +1,14 @@
+{
+  "basis": "汽车经销企业报名及动态名单约束深圳活动参与渠道，未覆盖全国。",
+  "created": "2026-12-30T21:05:30+08:00",
+  "from": "evt-sz-dealer",
+  "id": "edge-evt-sz-dealer-ind-auto",
+  "kind": "事实",
+  "relation": "关联",
+  "sources": [
+    "src-renew-sz"
+  ],
+  "strength": "官方原文",
+  "to": "ind-auto",
+  "type": "关系"
+}

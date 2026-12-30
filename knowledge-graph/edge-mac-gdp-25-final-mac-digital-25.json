@@ -1,0 +1,16 @@
+{
+  "basis": "固定数字经济分子，分母版本变化足以跨过10.95%的显示舍入界线。两份核算有共同资料，不构成独立验证。",
+  "created": "2026-12-30T21:05:30+08:00",
+  "from": "mac-gdp-25-final",
+  "id": "edge-mac-gdp-25-final-mac-digital-25",
+  "kind": "推论",
+  "relation": "关联",
+  "sources": [
+    "src-gdp-25-final",
+    "src-gdp-25-pre",
+    "src-digital-25"
+  ],
+  "strength": "间接证据",
+  "to": "mac-digital-25",
+  "type": "关系"
+}

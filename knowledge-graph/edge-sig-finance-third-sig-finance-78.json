@@ -1,0 +1,15 @@
+{
+  "basis": "28日三审与30日委员长会议有先后，尚不能确定具体条文获保留。",
+  "created": "2026-12-30T21:09:18+08:00",
+  "from": "sig-finance-third",
+  "id": "edge-sig-finance-third-sig-finance-78",
+  "kind": "事实",
+  "relation": "时间先后",
+  "sources": [
+    "src-finance-third",
+    "src-npc-78"
+  ],
+  "strength": "可靠媒体",
+  "to": "sig-finance-78",
+  "type": "关系"
+}

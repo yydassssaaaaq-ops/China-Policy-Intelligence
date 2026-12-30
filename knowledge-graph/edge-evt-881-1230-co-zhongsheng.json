@@ -1,0 +1,15 @@
+{
+  "basis": "联交所881日线观察。集团未按深圳报名企业和车型披露对应交易。",
+  "created": "2026-12-30T21:05:30+08:00",
+  "from": "evt-881-1230",
+  "id": "edge-evt-881-1230-co-zhongsheng",
+  "kind": "事实",
+  "relation": "关联",
+  "sources": [
+    "src-hkex-1230",
+    "src-co-zhongsheng"
+  ],
+  "strength": "公开统计",
+  "to": "co-zhongsheng",
+  "type": "关系"
+}

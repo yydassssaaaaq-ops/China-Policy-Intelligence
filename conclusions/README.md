@@ -4,6 +4,7 @@
 
 | 核心判断 | 信心与保留条件 | 下一项可改变判断的材料 |
 |---|---|---|
+| [首批缩小后汽车金额如何持平](con-batch-share.json) · [三年对照](../docs/batches-2027.md) · [图](https://yydassssaaaaq-ops.github.io/China-Policy-Intelligence/#con-batch-share) | 高，限同口径首批中央额度。汽车份额须达到上年的 1.5625 倍 | 核批次是否可分、品类调剂、后续下达与净兑付 |
 | [置换比新购多补多少](con-renew-gap.json) · [分档复算](../docs/renew-2027.md) · [图](https://yydassssaaaaq-ops.github.io/China-Policy-Intelligence/#con-renew-gap) | 中，若同车可改选且互斥，差额在 18.75 万元车价达到 3,750 元 | 新购限制、三档互斥、计价基础及旧车交售率 |
 | [跨年汽车补贴申请不能直接计作新制应税销量](con-auto-cutoff.json) · [三地对照](../docs/auto-2026-12.md) · [图](https://yydassssaaaaq-ops.github.io/China-Policy-Intelligence/#con-auto-cutoff) | 高，仅指样本口径。实际错配比例未知 | 分开票地的凭证、首次申请、补正与申报批次交叉表 |
 | [征收后移与地方增收有时间差](con-retail.json) · [图](https://yydassssaaaaq-ops.github.io/China-Policy-Intelligence/#con-retail) | 高，仅限改革初期 | 追溯生效的分成文件、2027 年预算安排 |

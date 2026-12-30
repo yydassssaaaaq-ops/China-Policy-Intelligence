@@ -1,0 +1,15 @@
+{
+  "basis": "前者分列地方债发行、还本及余额，后者仅给政府债券净融资，不能拼接月度余额。",
+  "created": "2026-12-30T21:05:30+08:00",
+  "from": "fis-debt",
+  "id": "edge-fis-debt-mac-bonds-2611",
+  "kind": "事实",
+  "relation": "关联",
+  "sources": [
+    "src-fis-debt",
+    "src-pb-bond-2611"
+  ],
+  "strength": "公开统计",
+  "to": "mac-bonds-2611",
+  "type": "关系"
+}

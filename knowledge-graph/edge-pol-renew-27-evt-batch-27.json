@@ -1,0 +1,15 @@
+{
+  "basis": "按公开日，资金渠道规则先于首批金额披露。实际下达日期未明。",
+  "created": "2026-12-30T21:05:30+08:00",
+  "from": "pol-renew-27",
+  "id": "edge-pol-renew-27-evt-batch-27",
+  "kind": "事实",
+  "relation": "时间先后",
+  "sources": [
+    "src-renew-plan-27",
+    "src-batch-27"
+  ],
+  "strength": "官方原文",
+  "to": "evt-batch-27",
+  "type": "关系"
+}

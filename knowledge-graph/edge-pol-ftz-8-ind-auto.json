@@ -1,0 +1,14 @@
+{
+  "basis": "若试点以外的口岸减少重复查验，出口车辆等待时间可能缩短。核对同航线查验次数及排队时长，剔除运力变化。境内零售另查。",
+  "created": "2026-12-30T21:05:30+08:00",
+  "from": "pol-ftz-8",
+  "id": "edge-pol-ftz-8-ind-auto",
+  "kind": "因果假设",
+  "relation": "可能导致",
+  "sources": [
+    "src-ftz-8"
+  ],
+  "strength": "间接证据",
+  "to": "ind-auto",
+  "type": "关系"
+}

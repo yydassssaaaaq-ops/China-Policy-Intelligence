@@ -1,0 +1,15 @@
+{
+  "basis": "同一累计期内，社保基金累计结余与一般公共预算社会保障和就业支出分属不同口径，不能相减。",
+  "created": "2026-12-30T21:05:30+08:00",
+  "from": "mac-jobs-2611",
+  "id": "edge-mac-jobs-2611-fis-budget",
+  "kind": "事实",
+  "relation": "关联",
+  "sources": [
+    "src-jobs-2611",
+    "src-fis-2611"
+  ],
+  "strength": "公开统计",
+  "to": "fis-budget",
+  "type": "关系"
+}

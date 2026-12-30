@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-23",
+  "grade": null,
+  "id": "src-pb-bond-2611",
+  "locator": "2026年11月金融市场运行情况，二、债券市场运行情况首段，资料来源见文末",
+  "origin": "pbc-market-202611",
+  "publisher": "中国人民银行",
+  "recorded": "2026-12-30T21:05:30+08:00",
+  "regions": [
+    "全国"
+  ],
+  "released_at": "2026-12-23T18:00:05+08:00",
+  "sources": [],
+  "strength": "公开统计",
+  "summary": "政府债券当月净融资12976.8亿元，同比多899.7亿元。此项未单列地方。",
+  "tags": [
+    "债务",
+    "金融",
+    "债券"
+  ],
+  "title": "11月政府债券净融资",
+  "type": "证据",
+  "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122316001575299/index.html"
+}

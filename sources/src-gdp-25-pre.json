@@ -1,0 +1,22 @@
+{
+  "date": "2026-01-20",
+  "grade": null,
+  "id": "src-gdp-25-pre",
+  "locator": "四季度和全年初步核算结果，1月20日09时30分，表1 GDP行全年列",
+  "origin": "nbs-gdp-2025-pre",
+  "publisher": "国家统计局",
+  "recorded": "2026-12-30T21:05:30+08:00",
+  "regions": [
+    "全国"
+  ],
+  "sources": [],
+  "strength": "公开统计",
+  "summary": "全年现价GDP为1401879亿元，实际增速5.0%。仅供版本对照。",
+  "tags": [
+    "GDP",
+    "核算"
+  ],
+  "title": "2025年全年GDP初步核算",
+  "type": "证据",
+  "url": "https://www.stats.gov.cn/sj/zxfbhjd/202601/t20260120_1962349.html"
+}

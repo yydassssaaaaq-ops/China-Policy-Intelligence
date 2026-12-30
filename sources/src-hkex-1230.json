@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-30",
+  "grade": null,
+  "id": "src-hkex-1230",
+  "locator": "中文日报246/261230，市场摘要恒生指数行、报价881行及末尾今日除净/息股份表",
+  "origin": "hkex-daily",
+  "publisher": "香港交易及结算所有限公司",
+  "recorded": "2026-12-30T21:05:30+08:00",
+  "regions": [
+    "香港"
+  ],
+  "sources": [],
+  "strength": "公开统计",
+  "summary": "中升控股前收1.435港元，收1.415港元。恒指前收22496.09点，下午收22723.81点。当日除净名单未列881。",
+  "tags": [
+    "中升集团",
+    "恒生指数",
+    "市场行情"
+  ],
+  "title": "港交所日报 2026-12-30",
+  "type": "证据",
+  "url": "https://www.hkex.com.hk/chi/stat/smstat/dayquot/d261230c.htm"
+}
