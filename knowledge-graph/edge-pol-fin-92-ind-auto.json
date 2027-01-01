@@ -1,0 +1,16 @@
+{
+  "basis": "若渠道实际承担贷款营销或受托服务，应逐项复核资格和合同。只销售车辆不能据此确认新增义务。",
+  "created": "2027-01-01T21:13:30+08:00",
+  "from": "pol-fin-92",
+  "id": "edge-pol-fin-92-ind-auto",
+  "kind": "因果假设",
+  "relation": "可能导致",
+  "sources": [
+    "src-fin-text",
+    "src-fin-net",
+    "src-loan-165"
+  ],
+  "strength": "间接证据",
+  "to": "ind-auto",
+  "type": "关系"
+}

@@ -1,0 +1,15 @@
+{
+  "basis": "沈阳引用1897号，三类路径仍待细则。",
+  "created": "2027-01-01T21:13:30+08:00",
+  "from": "pol-renew-27",
+  "id": "edge-pol-renew-27-pol-renew-sy",
+  "kind": "事实",
+  "relation": "关联",
+  "sources": [
+    "src-renew-plan-27",
+    "src-renew-sy"
+  ],
+  "strength": "官方原文",
+  "to": "pol-renew-sy",
+  "type": "关系"
+}

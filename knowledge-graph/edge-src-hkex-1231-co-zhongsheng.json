@@ -1,0 +1,15 @@
+{
+  "basis": "12月31日中升收1.37港元，除净表未列。主席令公布在收市后，不归因于金融法。",
+  "created": "2027-01-01T21:13:30+08:00",
+  "from": "src-hkex-1231",
+  "id": "edge-src-hkex-1231-co-zhongsheng",
+  "kind": "事实",
+  "relation": "关联",
+  "sources": [
+    "src-hkex-1231",
+    "src-fin92"
+  ],
+  "strength": "公开统计",
+  "to": "co-zhongsheng",
+  "type": "关系"
+}

@@ -1,0 +1,15 @@
+{
+  "basis": "同次会议通过，均于4月1日施行。",
+  "created": "2027-01-01T21:13:30+08:00",
+  "from": "pol-bank-94",
+  "id": "edge-pol-bank-94-pol-fin-92",
+  "kind": "事实",
+  "relation": "关联",
+  "sources": [
+    "src-bank94",
+    "src-fin92"
+  ],
+  "strength": "官方原文",
+  "to": "pol-fin-92",
+  "type": "关系"
+}

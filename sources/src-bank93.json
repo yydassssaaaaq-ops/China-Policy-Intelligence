@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "grade": null,
+  "id": "src-bank93",
+  "locator": "主席令正文，19时30分。",
+  "origin": "npc-bank-93-20261231",
+  "publisher": "中华人民共和国主席令，中国政府网刊载",
+  "recorded": "2027-01-01T21:13:30+08:00",
+  "regions": [
+    "全国"
+  ],
+  "sources": [],
+  "strength": "官方原文",
+  "summary": "银行业监督管理法修订通过，2027年4月1日起施行。",
+  "tags": [
+    "立法",
+    "金融监管"
+  ],
+  "title": "主席令第九十三号",
+  "type": "证据",
+  "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7090260.htm"
+}

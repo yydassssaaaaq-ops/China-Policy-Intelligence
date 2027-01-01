@@ -1,0 +1,14 @@
+{
+  "basis": "建筑业调查覆盖面更宽，核对订单景气，不能替代公司新签金额。",
+  "created": "2027-01-01T21:13:30+08:00",
+  "from": "mac-pmi-2612",
+  "id": "edge-mac-pmi-2612-ind-infra",
+  "kind": "统计关联",
+  "relation": "关联",
+  "sources": [
+    "src-pmi-2612"
+  ],
+  "strength": "公开统计",
+  "to": "ind-infra",
+  "type": "关系"
+}

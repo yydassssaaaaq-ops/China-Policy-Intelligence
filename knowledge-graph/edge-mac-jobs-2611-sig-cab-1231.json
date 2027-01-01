@@ -1,0 +1,15 @@
+{
+  "basis": "就业与基金综述在先，无法识别新就业群体新增参保量。",
+  "created": "2027-01-01T21:13:30+08:00",
+  "from": "mac-jobs-2611",
+  "id": "edge-mac-jobs-2611-sig-cab-1231",
+  "kind": "事实",
+  "relation": "时间先后",
+  "sources": [
+    "src-jobs-2611",
+    "src-cab-1231"
+  ],
+  "strength": "官方原文",
+  "to": "sig-cab-1231",
+  "type": "关系"
+}

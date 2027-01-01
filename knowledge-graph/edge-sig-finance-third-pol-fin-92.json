@@ -1,0 +1,16 @@
+{
+  "basis": "三审报道的委托要求可在最终第39条核实。",
+  "created": "2027-01-01T21:13:30+08:00",
+  "from": "sig-finance-third",
+  "id": "edge-sig-finance-third-pol-fin-92",
+  "kind": "事实",
+  "relation": "时间先后",
+  "sources": [
+    "src-finance-third",
+    "src-fin92",
+    "src-fin-text"
+  ],
+  "strength": "官方原文",
+  "to": "pol-fin-92",
+  "type": "关系"
+}

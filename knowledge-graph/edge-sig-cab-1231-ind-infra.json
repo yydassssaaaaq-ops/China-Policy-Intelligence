@@ -1,0 +1,15 @@
+{
+  "basis": "加快拨付若穿透到施工方，可能先影响回款。若只停在上级下达，渠道未验证。",
+  "created": "2027-01-01T21:13:30+08:00",
+  "from": "sig-cab-1231",
+  "id": "edge-sig-cab-1231-ind-infra",
+  "kind": "因果假设",
+  "relation": "可能导致",
+  "sources": [
+    "src-cab-1231",
+    "src-crec-h126"
+  ],
+  "strength": "间接证据",
+  "to": "ind-infra",
+  "type": "关系"
+}

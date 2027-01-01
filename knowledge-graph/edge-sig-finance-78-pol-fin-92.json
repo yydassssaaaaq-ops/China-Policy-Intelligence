@@ -1,0 +1,16 @@
+{
+  "basis": "提交审议在先，主席令与受权全文确认通过。",
+  "created": "2027-01-01T21:13:30+08:00",
+  "from": "sig-finance-78",
+  "id": "edge-sig-finance-78-pol-fin-92",
+  "kind": "事实",
+  "relation": "时间先后",
+  "sources": [
+    "src-npc-78",
+    "src-fin92",
+    "src-fin-text"
+  ],
+  "strength": "官方原文",
+  "to": "pol-fin-92",
+  "type": "关系"
+}

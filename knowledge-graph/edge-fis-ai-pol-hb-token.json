@@ -1,0 +1,15 @@
+{
+  "basis": "同省算力券有服务机构衔接可能，不能把旧公示金额记作新一轮资金。",
+  "created": "2027-01-01T21:13:30+08:00",
+  "from": "fis-ai",
+  "id": "edge-fis-ai-pol-hb-token",
+  "kind": "推论",
+  "relation": "关联",
+  "sources": [
+    "src-fis-hb-list",
+    "src-hb-token"
+  ],
+  "strength": "间接证据",
+  "to": "pol-hb-token",
+  "type": "关系"
+}

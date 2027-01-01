@@ -1,0 +1,15 @@
+{
+  "basis": "同次发布正文和附表的结构化分项。",
+  "created": "2027-01-01T21:13:30+08:00",
+  "from": "evt-debt-2511",
+  "id": "edge-evt-debt-2511-fis-debt-2511",
+  "kind": "事实",
+  "relation": "关联",
+  "sources": [
+    "src-debt-2511",
+    "src-debt-tab-2511"
+  ],
+  "strength": "公开统计",
+  "to": "fis-debt-2511",
+  "type": "关系"
+}

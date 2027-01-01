@@ -1,0 +1,15 @@
+{
+  "basis": "同月不同范围。央行政府债券净融资不直接拆分为财政部地方债发行减还本。",
+  "created": "2027-01-01T21:13:30+08:00",
+  "from": "mac-bonds-2611",
+  "id": "edge-mac-bonds-2611-fis-debt-2611",
+  "kind": "统计关联",
+  "relation": "关联",
+  "sources": [
+    "src-pb-bond-2611",
+    "src-debt-2611"
+  ],
+  "strength": "公开统计",
+  "to": "fis-debt-2611",
+  "type": "关系"
+}

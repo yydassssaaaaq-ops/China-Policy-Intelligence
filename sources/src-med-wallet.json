@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "grade": null,
+  "id": "src-med-wallet",
+  "locator": "医保动态12月31日，首段及其中项。起点未列，跨省就医购药已含在消费内。",
+  "origin": "nhsa-wallet-20261230",
+  "publisher": "国家医疗保障局",
+  "recorded": "2027-01-01T21:13:30+08:00",
+  "regions": [
+    "全国"
+  ],
+  "sources": [],
+  "strength": "公开统计",
+  "summary": "截至12月30日，共济涉及37.80亿元，消费14.61亿元，其中代缴居民医保费10.27亿元。",
+  "tags": [
+    "医保",
+    "社保"
+  ],
+  "title": "医保钱包2.0共济额度与消费拆分",
+  "type": "证据",
+  "url": "https://www.nhsa.gov.cn/art/2026/12/31/art_14_23815.html"
+}

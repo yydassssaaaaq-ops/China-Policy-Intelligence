@@ -1,0 +1,16 @@
+{
+  "basis": "清单按2027年税则号列确定范围，具体加征措施另按原产地查。",
+  "created": "2027-01-01T21:13:30+08:00",
+  "from": "pol-tariff-27",
+  "id": "edge-pol-tariff-27-pol-can-9",
+  "kind": "事实",
+  "relation": "关联",
+  "sources": [
+    "src-tariff-27",
+    "src-can-0",
+    "src-can-2"
+  ],
+  "strength": "官方原文",
+  "to": "pol-can-9",
+  "type": "关系"
+}

@@ -1,0 +1,14 @@
+{
+  "basis": "基建分部覆盖铁路、公路、市政，具体资金来源未匹配。",
+  "created": "2027-01-01T21:13:30+08:00",
+  "from": "ind-infra",
+  "id": "edge-ind-infra-co-crec",
+  "kind": "事实",
+  "relation": "关联",
+  "sources": [
+    "src-crec-h126"
+  ],
+  "strength": "企业财报",
+  "to": "co-crec",
+  "type": "关系"
+}

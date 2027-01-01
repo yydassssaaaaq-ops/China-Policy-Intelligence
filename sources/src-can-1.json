@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-31",
+  "grade": null,
+  "id": "src-can-1",
+  "locator": "附件1第1至16行及脚注，以2027年税则号列为准。",
+  "origin": "tariff-ca-2026-9",
+  "publisher": "国务院关税税则委员会",
+  "recorded": "2027-01-01T21:13:30+08:00",
+  "regions": [
+    "全国"
+  ],
+  "sources": [],
+  "strength": "官方原文",
+  "summary": "16个号列涉及油渣饼、豌豆、龙虾与蟹。",
+  "tags": [
+    "关税",
+    "贸易",
+    "食品"
+  ],
+  "title": "加拿大商品清单一",
+  "type": "证据",
+  "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/P020261231316100075254.pdf"
+}

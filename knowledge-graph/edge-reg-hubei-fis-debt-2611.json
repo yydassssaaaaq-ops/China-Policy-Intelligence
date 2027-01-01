@@ -1,0 +1,14 @@
+{
+  "basis": "核湖北省行，不据发行推断算力券资金。",
+  "created": "2027-01-01T21:13:30+08:00",
+  "from": "reg-hubei",
+  "id": "edge-reg-hubei-fis-debt-2611",
+  "kind": "事实",
+  "relation": "关联",
+  "sources": [
+    "src-debt-tab-2611"
+  ],
+  "strength": "公开统计",
+  "to": "fis-debt-2611",
+  "type": "关系"
+}

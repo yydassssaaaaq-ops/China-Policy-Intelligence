@@ -1,0 +1,14 @@
+{
+  "basis": "增加旧年度次年仍可申报的地区样本，不能据此估算全国错配比例。",
+  "created": "2027-01-01T21:13:30+08:00",
+  "from": "pol-renew-sy",
+  "id": "edge-pol-renew-sy-con-auto-cutoff",
+  "kind": "推论",
+  "relation": "支持",
+  "sources": [
+    "src-renew-sy"
+  ],
+  "strength": "间接证据",
+  "to": "con-auto-cutoff",
+  "type": "关系"
+}

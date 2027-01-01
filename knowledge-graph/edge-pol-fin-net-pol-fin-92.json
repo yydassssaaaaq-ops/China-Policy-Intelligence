@@ -1,0 +1,15 @@
+{
+  "basis": "网络营销书面协议要求早于金融法施行，第37条要求遵守专门规定。",
+  "created": "2027-01-01T21:13:30+08:00",
+  "from": "pol-fin-net",
+  "id": "edge-pol-fin-net-pol-fin-92",
+  "kind": "事实",
+  "relation": "关联",
+  "sources": [
+    "src-fin-net",
+    "src-fin-text"
+  ],
+  "strength": "官方原文",
+  "to": "pol-fin-92",
+  "type": "关系"
+}

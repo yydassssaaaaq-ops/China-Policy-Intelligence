@@ -1,0 +1,15 @@
+{
+  "basis": "10月末至11月末债务余额增加7178亿元，与当月发行减还本相差1亿元。",
+  "created": "2027-01-01T21:13:30+08:00",
+  "from": "fis-debt",
+  "id": "edge-fis-debt-fis-debt-2611",
+  "kind": "事实",
+  "relation": "时间先后",
+  "sources": [
+    "src-fis-debt",
+    "src-debt-2611"
+  ],
+  "strength": "公开统计",
+  "to": "fis-debt-2611",
+  "type": "关系"
+}
